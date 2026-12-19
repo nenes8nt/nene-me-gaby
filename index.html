@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="NENE GABY">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-192.svg">
+<title>NENE GABY</title>
+<style>
+:root{
+  color-scheme:dark;
+  --background:#000;
+  --panel:#111;
+  --divider:#292929;
+  --white:#f5f5f5;
+  --muted:#858585;
+  --blue:#168ff0;
+  --on:#27d878;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--background);color:var(--white)}
+body{
+  min-height:100vh;
+  padding:env(safe-area-inset-top) 18px env(safe-area-inset-bottom);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+.app{width:100%;max-width:620px;margin:0 auto}
+.topbar{
+  height:94px;
+  display:grid;
+  grid-template-columns:42px 1fr 42px;
+  align-items:center;
+}
+.back{
+  border:0;background:transparent;color:var(--blue);
+  font-size:42px;font-weight:300;line-height:1;
+  padding:0;text-align:left;cursor:pointer;
+}
+.topbar h1{
+  margin:0;text-align:center;color:#f5f5f5;
+  font-size:19px;font-weight:700;letter-spacing:0;
+}
+.header-spacer{width:42px}
+.section-label{
+  margin:0 0 12px 18px;
+  color:#858585;font-size:11px;font-weight:800;
+  letter-spacing:.25px;line-height:1.3;
+}
+.menu{
+  overflow:hidden;background:var(--panel);
+  border-radius:16px;border:1px solid #171717;
+}
+.option{
+  min-height:71px;
+  padding:15px 16px 14px 18px;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:12px;border-bottom:1px solid var(--divider);
+}
+.option:last-child{border-bottom:0}
+.option-copy{min-width:0;flex:1}
+.heading{
+  display:flex;align-items:center;flex-wrap:wrap;gap:8px;
+}
+.name{
+  color:#f5f5f5;font-size:15px;font-weight:750;
+  line-height:1.25;letter-spacing:-.2px;
+}
+.tag{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:3px 9px;min-height:25px;
+  background:#242424;border:1px solid #383838;
+  border-radius:8px;color:#f2f2f2;
+  font-size:11px;font-weight:600;white-space:nowrap;
+}
+.subtitle{
+  display:block;margin-top:6px;color:var(--muted);
+  font-size:13px;line-height:1.2;
+}
+.switch{
+  appearance:none;-webkit-appearance:none;
+  position:relative;flex:0 0 46px;
+  width:46px;height:28px;margin:0;
+  border:0;border-radius:20px;background:#343436;
+  cursor:pointer;transition:background .18s ease;
+}
+.switch::before{
+  content:"";position:absolute;left:3px;top:3px;
+  width:22px;height:22px;border-radius:50%;
+  background:#fff;box-shadow:0 1px 2px #0005;
+  transition:transform .18s ease;
+}
+.switch:checked{background:var(--on)}
+.switch:checked::before{transform:translateX(18px)}
+.switch:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+@media(max-width:360px){
+  body{padding-left:14px;padding-right:14px}
+  .option{padding-left:14px;padding-right:13px;gap:8px}
+  .name{font-size:14px}
+  .tag{font-size:10px;padding-left:7px;padding-right:7px}
+}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <button class="back" id="backButton" type="button" aria-label="Back">‹</button>
+    <h1>NENE GABY</h1>
+    <span class="header-spacer" aria-hidden="true"></span>
+  </header>
+
+  <main>
+    <h2 class="section-label">MOD MENU FEATURES</h2>
+    <section class="menu" aria-label="Aim FFTH features">
+      <div class="option">
+        <div class="option-copy">
+          <div class="heading">
+            <span class="name">Aim Neck</span>
+            <span class="tag">[Aim FFTH]</span>
+          </div>
+          <small class="subtitle">assetinder</small>
+        </div>
+        <input class="switch" type="checkbox" aria-label="Aim Neck">
+      </div>
+
+      <div class="option">
+        <div class="option-copy">
+          <div class="heading">
+            <span class="name">Aim Drag + Neck</span>
+            <span class="tag">[Aim FFTH]</span>
+          </div>
+          <small class="subtitle">cache</small>
+        </div>
+        <input class="switch" type="checkbox" aria-label="Aim Drag + Neck">
+      </div>
+
+      <div class="option">
+        <div class="option-copy">
+          <div class="heading">
+            <span class="name">Aim Magic</span>
+            <span class="tag">[Aim FFTH]</span>
+          </div>
+          <small class="subtitle">cache</small>
+        </div>
+        <input class="switch" type="checkbox" aria-label="Aim Magic">
+      </div>
+
+      <div class="option">
+        <div class="option-copy">
+          <div class="heading">
+            <span class="name">Aim Body</span>
+            <span class="tag">[Aim FFTH]</span>
+          </div>
+          <small class="subtitle">cache</small>
+        </div>
+        <input class="switch" type="checkbox" checked aria-label="Aim Body">
+      </div>
+
+      <div class="option">
+        <div class="option-copy">
+          <div class="heading">
+            <span class="name">Aim Belly</span>
+            <span class="tag">[Aim FFTH]</span>
+          </div>
+          <small class="subtitle">cache</small>
+        </div>
+        <input class="switch" type="checkbox" aria-label="Aim Belly">
+      </div>
+
+      <div class="option">
+        <div class="option-copy">
+          <div class="heading">
+            <span class="name">Aim Lock</span>
+            <span class="tag">[Aim FFTH]</span>
+          </div>
+          <small class="subtitle">cache</small>
+        </div>
+        <input class="switch" type="checkbox" aria-label="Aim Lock">
+      </div>
+
+      <div class="option">
+        <div class="option-copy">
+          <div class="heading">
+            <span class="name">Aim Drag</span>
+            <span class="tag">[Aim FFTH]</span>
+          </div>
+          <small class="subtitle">assetinder</small>
+        </div>
+        <input class="switch" type="checkbox" aria-label="Aim Drag">
+      </div>
+    </section>
+  </main>
+</div>
+<script>
+document.getElementById('backButton').addEventListener('click', () => {
+  if (history.length > 1) history.back();
+});
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
+}
+</script>
+</body>
+</html>
